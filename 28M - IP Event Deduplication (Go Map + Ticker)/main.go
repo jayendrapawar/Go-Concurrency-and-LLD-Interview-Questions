@@ -6,6 +6,10 @@ import (
 	"time"
 )
 
+// New Relic Interview Question
+// Write a small Go function that deduplicates a stream of incoming IP-change 
+// events within a time window before forwarding them downstream.
+
 type IPEvent struct {
 	IP string
 }
