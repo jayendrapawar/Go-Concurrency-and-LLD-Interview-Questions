@@ -3,33 +3,24 @@
 A structured collection of Go concurrency, synchronization, and low-level system design (LLD) interview problems, organized strictly in **Easy → Medium → Hard** order.
 
 > **Excel Tracker:** [Go_Concurrency_Interview_Questions.xlsx](./Go_Concurrency_Interview_Questions.xlsx)
+
 > **Resource** [NVIDIA Design Interview Preparation](https://docs.google.com/document/u/0/d/1xkFVzVIwFqbjHydqly3hck1wZaga6t0b/mobilebasic?pli=1)
 ---
 
-## Progress Summary
 
-| Difficulty | Total | Done | Not Started | Progress | Folder Range |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **Easy** | 11 | 11 | 0 | 100.0% | `1E` – `11E` |
-| **Medium** | 19 | 19 | 0 | 100.0% | `12M` – `30M` |
-| **Hard** | 12 | 12 | 0 | 100.0% | `31H` – `42H` |
-| **Total** | **42** | **42** | **0** | **100.0%** | `1E` – `42H` |
-
----
-
-## Easy (`1E` – `11E`)
+## Easy (`01E` – `11E`)
 
 | Folder ID | Question | Source / Topic | Folder |
 | :--- | :--- | :--- | :--- |
-| `1E` | Print in Order | LeetCode 1114 | [1E - Print in Order (LeetCode 1114)](./1E%20-%20Print%20in%20Order%20%28LeetCode%201114%29/) |
-| `2E` | Print FooBar Alternately | LeetCode 1115 | [2E - Print FooBar Alternately (LeetCode 1115)](./2E%20-%20Print%20FooBar%20Alternately%20%28LeetCode%201115%29/) |
-| `3E` | Print Zero Even Odd | LeetCode 1116 | [3E - Print Zero Even Odd (LeetCode 1116)](./3E%20-%20Print%20Zero%20Even%20Odd%20%28LeetCode%201116%29/) |
-| `4E` | Parallel sum of a slice with WaitGroup | Custom (Go) | [4E - Parallel Sum of Slice](./4E%20-%20Parallel%20Sum%20of%20Slice/) |
-| `5E` | Concurrency-safe counter: mutex vs atomic, run under `-race` | Custom (Go) | [5E - Mutex vs Atomic Counter](./5E%20-%20Mutex%20vs%20Atomic%20Counter/) |
-| `6E` | Ping-pong between two goroutines | Custom (Go) | [6E - Ping Pong Goroutines](./6E%20-%20Ping%20Pong%20Goroutines/) |
-| `7E` | Generator / pipeline of squares | Custom (Go) | [7E - Square Pipeline](./7E%20-%20Square%20Pipeline/) |
-| `8E` | Timeout with `select` + `context.WithTimeout` | Custom (Go) | [8E - Timeout with Context](./8E%20-%20Timeout%20with%20Context/) |
-| `9E` | Fan-in merge of N channels | Custom (Go) | [9E - Fan-In Merge](./9E%20-%20Fan-In%20Merge/) |
+| `01E` | Print in Order | LeetCode 1114 | [01E - Print in Order (LeetCode 1114)](./01E%20-%20Print%20in%20Order%20%28LeetCode%201114%29/) |
+| `02E` | Print FooBar Alternately | LeetCode 1115 | [02E - Print FooBar Alternately (LeetCode 1115)](./02E%20-%20Print%20FooBar%20Alternately%20%28LeetCode%201115%29/) |
+| `03E` | Print Zero Even Odd | LeetCode 1116 | [03E - Print Zero Even Odd (LeetCode 1116)](./03E%20-%20Print%20Zero%20Even%20Odd%20%28LeetCode%201116%29/) |
+| `04E` | Parallel sum of a slice with WaitGroup | Custom (Go) | [04E - Parallel Sum of Slice](./04E%20-%20Parallel%20Sum%20of%20Slice/) |
+| `05E` | Concurrency-safe counter: mutex vs atomic, run under `-race` | Custom (Go) | [05E - Mutex vs Atomic Counter](./05E%20-%20Mutex%20vs%20Atomic%20Counter/) |
+| `06E` | Ping-pong between two goroutines | Custom (Go) | [06E - Ping Pong Goroutines](./06E%20-%20Ping%20Pong%20Goroutines/) |
+| `07E` | Generator / pipeline of squares | Custom (Go) | [07E - Square Pipeline](./07E%20-%20Square%20Pipeline/) |
+| `08E` | Timeout with `select` + `context.WithTimeout` | Custom (Go) | [08E - Timeout with Context](./08E%20-%20Timeout%20with%20Context/) |
+| `09E` | Fan-in merge of N channels | Custom (Go) | [09E - Fan-In Merge](./09E%20-%20Fan-In%20Merge/) |
 | `10E` | Worker pool returning results in input order | Custom (Go) | [10E - Ordered Worker Pool](./10E%20-%20Ordered%20Worker%20Pool/) |
 | `11E` | Fan-out channel distribution pattern | Custom (Go) | [11E - Fan-Out Pattern](./11E%20-%20Fan-Out%20Pattern/) |
 
