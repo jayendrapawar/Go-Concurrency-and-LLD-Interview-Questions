@@ -1,4 +1,4 @@
-﻿# Go Internals & Concurrency — Interview Questions
+﻿# Go Concurrency & LLD - Interview-Questions
 
 A structured collection of Go concurrency, synchronization, and low-level system design (LLD) interview problems, organized strictly in **Easy → Medium → Hard** order.
 
