@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"strconv"
 	"time"
 )
 
@@ -33,4 +34,22 @@ func main() {
 	for i := 0; i < 7; i++ {
 		fmt.Println("Request:", i+1, "Allowed:", sw.Allow())
 	}
+
+
+	fmt.Println("---- Sliding Window with TTL ----")
+
+    swTTL := NewSlidingWindowTTL(2, 3*time.Second, time.Second)
+    for i := 0; i < 7; i++ {
+        key := "user-" + strconv.Itoa(i%2)
+
+        fmt.Println(
+            "Request:", i+1,
+            "Key:", key,
+            "Allowed:", swTTL.Allow(key),
+        )
+    }
+    fmt.Println("Active keys:", swTTL.Keys())
+    time.Sleep(4 * time.Second)
+    fmt.Println("Evicted:", swTTL.Evict())
+    fmt.Println("Remaining keys:", swTTL.Keys())
 }
